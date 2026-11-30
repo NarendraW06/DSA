@@ -7,7 +7,7 @@ public:
         for (int k = l; k <= r; k++) {
             int sum = 0;
 
-            // Calculate the first window
+            
             for (int i = 0; i < k; i++) {
                 sum += nums[i];
             }
@@ -16,7 +16,7 @@ public:
                 ans = min(ans, sum);
             }
 
-            // Slide the window
+            
             for (int i = k; i < nums.size(); i++) {
                 sum -= nums[i - k];
                 sum += nums[i];
