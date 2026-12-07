@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/narendra-glitch/DSA/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/narendra-glitch/DSA/tree/master/0013-roman-to-integer) |
 | [0160-intersection-of-two-linked-lists](https://github.com/narendra-glitch/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/narendra-glitch/DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/narendra-glitch/DSA/tree/master/0202-happy-number) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/narendra-glitch/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/narendra-glitch/DSA/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/narendra-glitch/DSA/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/narendra-glitch/DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/narendra-glitch/DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/narendra-glitch/DSA/tree/master/0069-sqrtx) |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/narendra-glitch/DSA/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/narendra-glitch/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/narendra-glitch/DSA/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/narendra-glitch/DSA/tree/master/0242-valid-anagram) |
