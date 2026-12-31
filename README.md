@@ -497,4 +497,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/narendra-glitch/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/narendra-glitch/DSA/tree/master/0144-binary-tree-preorder-traversal) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/narendra-glitch/DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
